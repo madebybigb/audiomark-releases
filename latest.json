@@ -1,0 +1,15 @@
+{
+  "version": "0.1.0",
+  "notes": "No customer installer published yet. After the first GitHub release, bump version, set each OS artifact URL + sha256, then publish audiomark-releases.",
+  "installerUrl": null,
+  "installerSha256": null,
+  "silentArgs": ["/S"],
+  "platforms": {
+    "windows-x86_64": { "url": null, "sha256": null, "silentArgs": ["/S"] },
+    "windows-aarch64": { "url": null, "sha256": null, "silentArgs": ["/S"] },
+    "darwin-aarch64": { "url": null, "sha256": null, "silentArgs": [] },
+    "darwin-x86_64": { "url": null, "sha256": null, "silentArgs": [] },
+    "linux-x86_64": { "url": null, "sha256": null, "silentArgs": [] },
+    "linux-aarch64": { "url": null, "sha256": null, "silentArgs": [] }
+  }
+}
