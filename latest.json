@@ -1,11 +1,15 @@
 {
   "version": "0.1.0",
-  "notes": "No customer installer published yet. After the first GitHub release, bump version, set each OS artifact URL + sha256, then publish audiomark-releases.",
+  "notes": "add: first Windows x64 NSIS installer on the public GitHub feed — customers can download and in-app update on windows-x86_64",
   "installerUrl": null,
   "installerSha256": null,
   "silentArgs": ["/S"],
   "platforms": {
-    "windows-x86_64": { "url": null, "sha256": null, "silentArgs": ["/S"] },
+    "windows-x86_64": {
+      "url": "https://github.com/madebybigb/audiomark-releases/releases/download/v0.1.0/AudioMark_0.1.0_x64-setup.exe",
+      "sha256": "72e138c9f0f608ffdc26b9a737e57ac573789ed7075dba3bb040321fa7f7e3a5",
+      "silentArgs": ["/S"]
+    },
     "windows-aarch64": { "url": null, "sha256": null, "silentArgs": ["/S"] },
     "darwin-aarch64": { "url": null, "sha256": null, "silentArgs": [] },
     "darwin-x86_64": { "url": null, "sha256": null, "silentArgs": [] },
